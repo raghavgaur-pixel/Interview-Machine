@@ -1,0 +1,39 @@
+# 🧠 AI Interview Taker
+
+A desktop application built using **Python + PyQt5** that conducts mock technical interviews using a **local LLM powered by Ollama**.  
+It asks questions, listens to your answers, evaluates responses, and generates a complete interview report in **PDF** format.
+
+---
+
+## 🚀 Features
+
+- Enter any technical field (Python, ML, Web Dev, etc.)
+- Automatic generation of **10 interview questions** via Llama3
+- **Voice input** support using microphone
+- Real-time feedback and **rating out of 10**
+- Personalized improvement suggestions with Text-to-Speech support
+- **Dark UI theme** for a modern look
+- **PDF export** of entire interview session
+
+---
+
+## 🛠 Tech Stack
+
+| Component | Technology |
+|----------|------------|
+| UI | PyQt5 |
+| Local LLM | Ollama (Llama3 model) |
+| TTS | pyttsx3 |
+| Speech-to-Text | SpeechRecognition + Google API |
+| PDF Export | ReportLab |
+| API Requests | Requests |
+
+---
+
+## 📌 Requirements
+
+Install these Python libraries:
+
+```bash
+pip install pyqt5 pyttsx3 SpeechRecognition reportlab requests
+pip install PyAudio  # might require extra setup on Windows
